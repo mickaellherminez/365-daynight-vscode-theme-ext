@@ -46,7 +46,7 @@
       "title": "A new look every month.",
       "titleAccent": "Readable. Measured.",
       "lead": "{{THEMES}} color themes for VS Code, with measured contrast and published color vision simulations. Switch from day to night in one click or automatically.",
-      "listed": "Listed in the VS Code documentation, under <a href=\"{{VSCODE_DOCS_URL}}\">Recommended themes for color vision accessibility</a>.",
+      "listed": "These themes are listed in the <a href=\"{{VSCODE_DOCS_URL}}\">VS Code documentation</a> under \"Recommended themes for color vision accessibility\".",
       "install": "Install from the Marketplace",
       "statThemes": "themes",
       "statChecks": "checks passed",

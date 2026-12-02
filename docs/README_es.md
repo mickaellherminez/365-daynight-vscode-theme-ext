@@ -1,6 +1,10 @@
 # 365 Day & Night – Monthly Accessible Themes
 
-**Dale a VS Code un estilo nuevo cada mes: 48 temas diseñados para la accesibilidad, con contraste medido, que cambian entre el día y la noche con un clic o por sí solos.**
+**Dale a VS Code un estilo nuevo cada mes: 48 temas diseñados para la accesibilidad, con contraste medido, que cambian entre el día y la noche con un clic o por sí solos. Estos temas figuran en la [documentación de VS Code](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility), en la sección "Recommended themes for color vision accessibility".**
+
+![VS Code documentation section 'Recommended themes for color vision accessibility' listing 365 Day & Night](https://raw.githubusercontent.com/mickaellherminez/365-daynight-vscode-theme-ext/main/assets/screenshots/vscode-docs-listing.png)
+
+*[Source: VS Code documentation, captured on 2026-12-02](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility)*
 
 [![Versión en el Marketplace](https://vsmarketplacebadges.dev/version-short/mickaellherminez.365-daynight-vscode-theme-ext.svg?subject=Marketplace&style=flat)](https://marketplace.visualstudio.com/items?itemName=mickaellherminez.365-daynight-vscode-theme-ext)
 [![Instalaciones](https://vsmarketplacebadges.dev/installs-short/mickaellherminez.365-daynight-vscode-theme-ext.svg?style=flat)](https://marketplace.visualstudio.com/items?itemName=mickaellherminez.365-daynight-vscode-theme-ext)
@@ -37,8 +41,6 @@ Escarcha en enero, brotes tiernos en marzo, una laguna en julio, hojas otoñales
 El texto alcanza un contraste de al menos 4,5:1 (WCAG AA) en los temas Light y Dark, y de 7:1 (WCAG AAA) en todo el texto de los temas High Contrast, salvo en las líneas seleccionadas de la consola de depuración (4,5:1). Los colores de sintaxis, los errores y los cambios de Git siguen siendo distinguibles en las simulaciones de daltonismo, y los comentarios y el código obsoleto o no válido también se diferencian con cursiva, tachado o subrayado.
 
 **La prueba:** cada tema debe superar una auditoría automática de más de 250 comprobaciones antes de cada publicación, y [el informe completo](AUDIT.md) da los resultados de cada tema y los límites de la auditoría. El daltonismo se comprueba con simulaciones, así que los comentarios de personas reales son muy bienvenidos: [únete a la convocatoria de probadores](https://github.com/mickaellherminez/365-daynight-vscode-theme-ext/issues/47).
-
-**Incluido por VS Code:** la [documentación de VS Code](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility) (en inglés) incluye estos temas entre los *Recommended themes for color vision accessibility* (temas recomendados para la visión de los colores).
 
 ### 🌗 El día y la noche, sin pensarlo
 

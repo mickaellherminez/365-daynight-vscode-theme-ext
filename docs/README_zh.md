@@ -1,6 +1,10 @@
 # 365 Day & Night – Monthly Accessible Themes
 
-**让 VS Code 每个月都焕然一新：48 款为无障碍而设计、对比度经过测量的主题，一键或自动在白天与夜晚之间切换。**
+**让 VS Code 每个月都焕然一新：48 款为无障碍而设计、对比度经过测量的主题，一键或自动在白天与夜晚之间切换。 这些主题已列入 [VS Code 文档](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility) 的 "Recommended themes for color vision accessibility" 部分。**
+
+![VS Code documentation section 'Recommended themes for color vision accessibility' listing 365 Day & Night](https://raw.githubusercontent.com/mickaellherminez/365-daynight-vscode-theme-ext/main/assets/screenshots/vscode-docs-listing.png)
+
+*[Source: VS Code documentation, captured on 2026-12-02](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility)*
 
 [![Marketplace 版本](https://vsmarketplacebadges.dev/version-short/mickaellherminez.365-daynight-vscode-theme-ext.svg?subject=Marketplace&style=flat)](https://marketplace.visualstudio.com/items?itemName=mickaellherminez.365-daynight-vscode-theme-ext)
 [![安装量](https://vsmarketplacebadges.dev/installs-short/mickaellherminez.365-daynight-vscode-theme-ext.svg?style=flat)](https://marketplace.visualstudio.com/items?itemName=mickaellherminez.365-daynight-vscode-theme-ext)
@@ -37,8 +41,6 @@ code --install-extension mickaellherminez.365-daynight-vscode-theme-ext
 文本对比度在 Light 和 Dark 主题中至少为 4.5:1（WCAG AA），High Contrast 主题中所有文本至少为 7:1（WCAG AAA），调试控制台中选中的行除外（4.5:1）。在色觉障碍模拟中，语法颜色、错误和 Git 更改仍可区分，注释、已弃用代码和无效代码还会用斜体、删除线或下划线来区分。
 
 **依据：** 每款主题在每次发布前都必须通过 250 多项自动审核，[完整报告](AUDIT.md)列出了每款主题的结果和审核的局限。色觉障碍通过模拟进行检查，因此非常欢迎真实用户的反馈：[参加测试招募](https://github.com/mickaellherminez/365-daynight-vscode-theme-ext/issues/47)。
-
-**VS Code 收录：** [VS Code 文档](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility)（英文）将这些主题列入 *Recommended themes for color vision accessibility*（推荐的色觉无障碍主题）。
 
 ### 🌗 白天与夜晚，无需操心
 

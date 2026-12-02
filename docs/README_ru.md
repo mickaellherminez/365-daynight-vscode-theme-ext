@@ -1,6 +1,10 @@
 # 365 Day & Night – Monthly Accessible Themes
 
-**Новый облик VS Code каждый месяц: 48 тем, созданных с упором на доступность и с измеренным контрастом, которые переключаются между днём и ночью одним кликом или сами.**
+**Новый облик VS Code каждый месяц: 48 тем, созданных с упором на доступность и с измеренным контрастом, которые переключаются между днём и ночью одним кликом или сами. Эти темы перечислены в [документации VS Code](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility) в разделе "Recommended themes for color vision accessibility".**
+
+![VS Code documentation section 'Recommended themes for color vision accessibility' listing 365 Day & Night](https://raw.githubusercontent.com/mickaellherminez/365-daynight-vscode-theme-ext/main/assets/screenshots/vscode-docs-listing.png)
+
+*[Source: VS Code documentation, captured on 2026-12-02](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility)*
 
 [![Версия в Marketplace](https://vsmarketplacebadges.dev/version-short/mickaellherminez.365-daynight-vscode-theme-ext.svg?subject=Marketplace&style=flat)](https://marketplace.visualstudio.com/items?itemName=mickaellherminez.365-daynight-vscode-theme-ext)
 [![Установки](https://vsmarketplacebadges.dev/installs-short/mickaellherminez.365-daynight-vscode-theme-ext.svg?style=flat)](https://marketplace.visualstudio.com/items?itemName=mickaellherminez.365-daynight-vscode-theme-ext)
@@ -37,8 +41,6 @@ code --install-extension mickaellherminez.365-daynight-vscode-theme-ext
 Контраст текста составляет не менее 4,5:1 (WCAG AA) в темах Light и Dark и 7:1 (WCAG AAA) для всего текста в темах High Contrast, кроме выделенных строк в консоли отладки (4,5:1). Цвета синтаксиса, ошибки и изменения Git остаются различимыми в симуляциях дальтонизма, а комментарии, устаревший и недопустимый код отличаются ещё и курсивом, зачёркиванием или подчёркиванием.
 
 **Доказательство:** перед каждой публикацией каждая тема должна пройти автоматический аудит из более чем 250 проверок, а [полный отчёт](AUDIT.md) содержит результаты каждой темы и ограничения аудита. Дальтонизм проверяется моделированием, поэтому отзывы реальных людей очень важны: [примите участие в тестировании](https://github.com/mickaellherminez/365-daynight-vscode-theme-ext/issues/47).
-
-**В списке VS Code:** [документация VS Code](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility) (на английском) включает эти темы в раздел *Recommended themes for color vision accessibility* (рекомендуемые темы для цветового зрения).
 
 ### 🌗 День и ночь, не задумываясь
 

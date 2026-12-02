@@ -1,6 +1,10 @@
 # 365 Day & Night – Monthly Accessible Themes
 
-**Give VS Code a new look every month: 48 themes designed for accessibility, with measured contrast, that switch between day and night in one click or on their own.**
+**Give VS Code a new look every month: 48 themes designed for accessibility, with measured contrast, that switch between day and night in one click or on their own. These themes are listed in the [VS Code documentation](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility) under "Recommended themes for color vision accessibility".**
+
+![VS Code documentation section 'Recommended themes for color vision accessibility' listing 365 Day & Night](https://raw.githubusercontent.com/mickaellherminez/365-daynight-vscode-theme-ext/main/assets/screenshots/vscode-docs-listing.png)
+
+*[Source: VS Code documentation, captured on 2026-12-02](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility)*
 
 [![Visual Studio Marketplace Version](https://vsmarketplacebadges.dev/version-short/mickaellherminez.365-daynight-vscode-theme-ext.svg?subject=Marketplace&style=flat)](https://marketplace.visualstudio.com/items?itemName=mickaellherminez.365-daynight-vscode-theme-ext)
 [![Installs](https://vsmarketplacebadges.dev/installs-short/mickaellherminez.365-daynight-vscode-theme-ext.svg?style=flat)](https://marketplace.visualstudio.com/items?itemName=mickaellherminez.365-daynight-vscode-theme-ext)
@@ -37,8 +41,6 @@ Frost in January, young shoots in March, a lagoon in July, autumn leaves in Octo
 Text reaches a contrast of at least 4.5:1 (WCAG AA) in Light and Dark themes, and 7:1 (WCAG AAA) for all text in High Contrast themes, except selected lines in the debug console (4.5:1). Syntax colors, errors and Git changes stay distinct in color blindness simulations, and comments, deprecated and invalid code also differ by italics, strikethrough or underline.
 
 **The proof:** every theme must pass an automated audit of more than 250 checks before each release, and [the full report](docs/AUDIT.md) gives the results of each theme and the limits of the audit. Color blindness is checked with simulations, so feedback from real eyes is very welcome: [join the call for testers](https://github.com/mickaellherminez/365-daynight-vscode-theme-ext/issues/47).
-
-**Listed by VS Code:** the [VS Code documentation](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility) lists these themes under *Recommended themes for color vision accessibility*.
 
 ### 🌗 Day and night, without thinking about it
 

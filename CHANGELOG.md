@@ -4,6 +4,11 @@ All notable changes to the "365-daynight-vscode-theme-ext" extension will be doc
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.7] - 2026-12-02
+
+### Changed
+- The Marketplace tagline, README introductions in all 10 languages and website hero highlight that these themes are listed in the [VS Code documentation](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility) under "Recommended themes for color vision accessibility". Each README introduction is followed by a documentation screenshot reference with its source and capture date.
+
 ## [1.0.6] - 2026-11-20
 
 ### Changed

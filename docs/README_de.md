@@ -1,6 +1,10 @@
 # 365 Day & Night – Monthly Accessible Themes
 
-**Gib VS Code jeden Monat einen neuen Look: 48 auf Barrierefreiheit ausgelegte Themes mit gemessenem Kontrast, die per Klick oder von selbst zwischen Tag und Nacht wechseln.**
+**Gib VS Code jeden Monat einen neuen Look: 48 auf Barrierefreiheit ausgelegte Themes mit gemessenem Kontrast, die per Klick oder von selbst zwischen Tag und Nacht wechseln. Diese Themes sind in der [VS-Code-Dokumentation](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility) unter "Recommended themes for color vision accessibility" gelistet.**
+
+![VS Code documentation section 'Recommended themes for color vision accessibility' listing 365 Day & Night](https://raw.githubusercontent.com/mickaellherminez/365-daynight-vscode-theme-ext/main/assets/screenshots/vscode-docs-listing.png)
+
+*[Source: VS Code documentation, captured on 2026-12-02](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility)*
 
 [![Version im Marketplace](https://vsmarketplacebadges.dev/version-short/mickaellherminez.365-daynight-vscode-theme-ext.svg?subject=Marketplace&style=flat)](https://marketplace.visualstudio.com/items?itemName=mickaellherminez.365-daynight-vscode-theme-ext)
 [![Installationen](https://vsmarketplacebadges.dev/installs-short/mickaellherminez.365-daynight-vscode-theme-ext.svg?style=flat)](https://marketplace.visualstudio.com/items?itemName=mickaellherminez.365-daynight-vscode-theme-ext)
@@ -37,8 +41,6 @@ Raureif im Januar, junge Triebe im März, eine Lagune im Juli, Herbstlaub im Okt
 Text erreicht einen Kontrast von mindestens 4,5:1 (WCAG AA) in den Light- und Dark-Themes und 7:1 (WCAG AAA) für den gesamten Text der High-Contrast-Themes, außer für ausgewählte Zeilen in der Debugkonsole (4,5:1). Syntaxfarben, Fehler und Git-Änderungen bleiben in den Simulationen der Farbenblindheit unterscheidbar, und Kommentare, veralteter und ungültiger Code unterscheiden sich auch durch Kursivschrift, Durchstreichung oder Unterstreichung.
 
 **Der Beweis:** Jedes Theme muss vor jeder Veröffentlichung ein automatisches Audit mit mehr als 250 Prüfungen bestehen, und [der vollständige Bericht](AUDIT.md) nennt die Ergebnisse jedes Themes und die Grenzen des Audits. Farbenblindheit wird per Simulation geprüft, daher sind Rückmeldungen von echten Menschen sehr willkommen: [Mach beim Testaufruf mit](https://github.com/mickaellherminez/365-daynight-vscode-theme-ext/issues/47).
-
-**Von VS Code gelistet:** Die [VS-Code-Dokumentation](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility) (auf Englisch) führt diese Themes unter *Recommended themes for color vision accessibility* (empfohlene Themes für das Farbsehen).
 
 ### 🌗 Tag und Nacht, ganz ohne Nachdenken
 

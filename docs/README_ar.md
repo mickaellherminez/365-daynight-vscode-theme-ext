@@ -2,7 +2,11 @@
 
 # 365 Day & Night – Monthly Accessible Themes
 
-**امنح VS Code مظهرًا جديدًا كل شهر: 48 سمة مصممة لسهولة الوصول، بتباين مُقاس، تتبدل بين النهار والليل بنقرة واحدة أو من تلقاء نفسها.**
+**امنح VS Code مظهرًا جديدًا كل شهر: 48 سمة مصممة لسهولة الوصول، بتباين مُقاس، تتبدل بين النهار والليل بنقرة واحدة أو من تلقاء نفسها. هذه السمات مُدرجة في [وثائق VS Code](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility) ضمن قسم "Recommended themes for color vision accessibility".**
+
+![VS Code documentation section 'Recommended themes for color vision accessibility' listing 365 Day & Night](https://raw.githubusercontent.com/mickaellherminez/365-daynight-vscode-theme-ext/main/assets/screenshots/vscode-docs-listing.png)
+
+*[Source: VS Code documentation, captured on 2026-12-02](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility)*
 
 [![الإصدار في Marketplace](https://vsmarketplacebadges.dev/version-short/mickaellherminez.365-daynight-vscode-theme-ext.svg?subject=Marketplace&style=flat)](https://marketplace.visualstudio.com/items?itemName=mickaellherminez.365-daynight-vscode-theme-ext)
 [![عدد التثبيتات](https://vsmarketplacebadges.dev/installs-short/mickaellherminez.365-daynight-vscode-theme-ext.svg?style=flat)](https://marketplace.visualstudio.com/items?itemName=mickaellherminez.365-daynight-vscode-theme-ext)
@@ -43,8 +47,6 @@ code --install-extension mickaellherminez.365-daynight-vscode-theme-ext
 يبلغ تباين النص 4.5:1 على الأقل (WCAG AA) في سمات Light وDark، و7:1 (WCAG AAA) لكل النص في سمات High Contrast، باستثناء الأسطر المحددة في وحدة تحكم تصحيح الأخطاء (4.5:1). تبقى ألوان الشيفرة والأخطاء وتغييرات Git مميزة في محاكاة عمى الألوان، وتتميز التعليقات والشيفرة المهملة وغير الصالحة أيضًا بالخط المائل أو الشطب أو التسطير.
 
 **الدليل:** يجب أن تجتاز كل سمة تدقيقًا آليًا يضم أكثر من 250 فحصًا قبل كل إصدار، ويعرض [التقرير الكامل](AUDIT.md) نتائج كل سمة وحدود التدقيق. يُفحص عمى الألوان بالمحاكاة، لذا نرحب كثيرًا بملاحظات الأشخاص الحقيقيين: [انضم إلى دعوة المختبرين](https://github.com/mickaellherminez/365-daynight-vscode-theme-ext/issues/47).
-
-**مُدرجة لدى VS Code:** تُدرج [وثائق VS Code](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility) (بالإنجليزية) هذه السمات ضمن *Recommended themes for color vision accessibility* (السمات الموصى بها لرؤية الألوان).
 
 ### 🌗 النهار والليل دون تفكير
 

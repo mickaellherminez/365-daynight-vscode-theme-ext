@@ -1,6 +1,10 @@
 # 365 Day & Night – Monthly Accessible Themes
 
-**VS Code に毎月新しい雰囲気を。ワンクリックでも自動でも昼と夜を切り替えられる、アクセシビリティを考えて設計し、コントラストを測定した 48 のテーマです。**
+**VS Code に毎月新しい雰囲気を。ワンクリックでも自動でも昼と夜を切り替えられる、アクセシビリティを考えて設計し、コントラストを測定した 48 のテーマです。 これらのテーマは [VS Code のドキュメント](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility) の "Recommended themes for color vision accessibility" セクションに掲載されています。**
+
+![VS Code documentation section 'Recommended themes for color vision accessibility' listing 365 Day & Night](https://raw.githubusercontent.com/mickaellherminez/365-daynight-vscode-theme-ext/main/assets/screenshots/vscode-docs-listing.png)
+
+*[Source: VS Code documentation, captured on 2026-12-02](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility)*
 
 [![Marketplace のバージョン](https://vsmarketplacebadges.dev/version-short/mickaellherminez.365-daynight-vscode-theme-ext.svg?subject=Marketplace&style=flat)](https://marketplace.visualstudio.com/items?itemName=mickaellherminez.365-daynight-vscode-theme-ext)
 [![インストール数](https://vsmarketplacebadges.dev/installs-short/mickaellherminez.365-daynight-vscode-theme-ext.svg?style=flat)](https://marketplace.visualstudio.com/items?itemName=mickaellherminez.365-daynight-vscode-theme-ext)
@@ -37,8 +41,6 @@ code --install-extension mickaellherminez.365-daynight-vscode-theme-ext
 テキストのコントラストは、Light と Dark のテーマで 4.5:1 以上（WCAG AA）、High Contrast のテーマではすべてのテキストが 7:1 以上（WCAG AAA）です（デバッグ コンソールで選択した行は 4.5:1）。構文の色、エラー、Git の変更は色覚シミュレーションでも区別でき、コメント、非推奨のコード、無効なコードは斜体、取り消し線、下線でも区別されます。
 
 **根拠：** 各テーマは公開のたびに 250 項目以上の自動監査に合格する必要があり、[詳しいレポート](AUDIT.md)で各テーマの結果と監査の限界を確認できます。色覚はシミュレーションで確認しているため、実際の利用者の声を歓迎します。[テスター募集に参加する](https://github.com/mickaellherminez/365-daynight-vscode-theme-ext/issues/47)。
-
-**VS Code に掲載：** [VS Code のドキュメント](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility)（英語）は、これらのテーマを *Recommended themes for color vision accessibility*（色覚のアクセシビリティに推奨されるテーマ）に掲載しています。
 
 ### 🌗 昼も夜も、意識せずに
 

@@ -1,6 +1,10 @@
 # 365 Day & Night – Monthly Accessible Themes
 
-**Dê ao VS Code um visual novo a cada mês: 48 temas pensados para a acessibilidade, com contraste medido, que alternam entre dia e noite com um clique ou sozinhos.**
+**Dê ao VS Code um visual novo a cada mês: 48 temas pensados para a acessibilidade, com contraste medido, que alternam entre dia e noite com um clique ou sozinhos. Estes temas estão listados na [documentação do VS Code](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility), na seção "Recommended themes for color vision accessibility".**
+
+![VS Code documentation section 'Recommended themes for color vision accessibility' listing 365 Day & Night](https://raw.githubusercontent.com/mickaellherminez/365-daynight-vscode-theme-ext/main/assets/screenshots/vscode-docs-listing.png)
+
+*[Source: VS Code documentation, captured on 2026-12-02](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility)*
 
 [![Versão no Marketplace](https://vsmarketplacebadges.dev/version-short/mickaellherminez.365-daynight-vscode-theme-ext.svg?subject=Marketplace&style=flat)](https://marketplace.visualstudio.com/items?itemName=mickaellherminez.365-daynight-vscode-theme-ext)
 [![Instalações](https://vsmarketplacebadges.dev/installs-short/mickaellherminez.365-daynight-vscode-theme-ext.svg?style=flat)](https://marketplace.visualstudio.com/items?itemName=mickaellherminez.365-daynight-vscode-theme-ext)
@@ -37,8 +41,6 @@ Geada em janeiro, brotos novos em março, uma lagoa em julho, folhas de outono e
 O texto atinge contraste de pelo menos 4,5:1 (WCAG AA) nos temas Light e Dark, e 7:1 (WCAG AAA) em todo o texto dos temas High Contrast, exceto nas linhas selecionadas do console de depuração (4,5:1). As cores de sintaxe, os erros e as alterações do Git continuam distintos nas simulações de daltonismo, e comentários, código obsoleto e código inválido também se diferenciam por itálico, riscado ou sublinhado.
 
 **A prova:** cada tema precisa passar por uma auditoria automática de mais de 250 verificações antes de cada publicação, e [o relatório completo](AUDIT.md) traz os resultados de cada tema e os limites da auditoria. O daltonismo é verificado com simulações, então a opinião de pessoas reais é muito bem-vinda: [participe da chamada para testadores](https://github.com/mickaellherminez/365-daynight-vscode-theme-ext/issues/47).
-
-**Listado pelo VS Code:** a [documentação do VS Code](https://code.visualstudio.com/docs/configure/accessibility/accessibility#_recommended-themes-for-color-vision-accessibility) (em inglês) inclui estes temas entre os *Recommended themes for color vision accessibility* (temas recomendados para a visão de cores).
 
 ### 🌗 Dia e noite, sem precisar pensar
 
